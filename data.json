@@ -1,7 +1,7 @@
 {
   "league_name": "FPL okresu Benešov",
   "season": "2026/27",
-  "generated_at": "2026-12-21T01:23:45Z",
+  "generated_at": "2026-12-22T03:23:43Z",
   "current_gw": 16,
   "current_gw_finished": false,
   "current_gw_data_checked": false,
@@ -88,16 +88,16 @@
   "players": [
     {
       "name": "Josef Mokráň",
-      "total": 1072.0,
+      "total": 1074.0,
       "transfer_cost": 0,
       "avg": 66,
-      "form5": 332.0,
-      "sd": 19.9,
+      "form5": 334.0,
+      "sd": 20.0,
       "consistency": 69.6,
       "max": 106.0,
       "min": 37.0,
-      "current_gw_points": 85.0,
-      "half1": 1072.0,
+      "current_gw_points": 87.0,
+      "half1": 1074.0,
       "half2": 0,
       "gws": [
         70.0,
@@ -115,7 +115,7 @@
         49.0,
         66.0,
         76.0,
-        85.0,
+        87.0,
         null,
         null,
         null,
@@ -149,16 +149,16 @@
     },
     {
       "name": "Tomáš Kreps",
-      "total": 1049.0,
+      "total": 1051.0,
       "transfer_cost": 0,
       "avg": 65,
-      "form5": 320.0,
-      "sd": 18.2,
+      "form5": 322.0,
+      "sd": 18.3,
       "consistency": 71.5,
       "max": 109.0,
       "min": 33.0,
-      "current_gw_points": 79.0,
-      "half1": 1049.0,
+      "current_gw_points": 81.0,
+      "half1": 1051.0,
       "half2": 0,
       "gws": [
         64.0,
@@ -176,7 +176,7 @@
         54.0,
         58.0,
         58.0,
-        79.0,
+        81.0,
         null,
         null,
         null,
@@ -271,16 +271,16 @@
     },
     {
       "name": "Martin Vácha",
-      "total": 1016.0,
+      "total": 1020.0,
       "transfer_cost": 0,
       "avg": 63,
-      "form5": 313.0,
-      "sd": 21.0,
+      "form5": 317.0,
+      "sd": 21.1,
       "consistency": 65.8,
       "max": 109.0,
       "min": 28.0,
-      "current_gw_points": 75.0,
-      "half1": 1016.0,
+      "current_gw_points": 79.0,
+      "half1": 1020.0,
       "half2": 0,
       "gws": [
         52.0,
@@ -298,7 +298,7 @@
         49.0,
         38.0,
         86.0,
-        75.0,
+        79.0,
         null,
         null,
         null,
@@ -454,16 +454,16 @@
     },
     {
       "name": "Denis Dvořák",
-      "total": 937.0,
+      "total": 939.0,
       "transfer_cost": 0,
       "avg": 57,
-      "form5": 259.0,
-      "sd": 15.1,
+      "form5": 261.0,
+      "sd": 15.3,
       "consistency": 74.4,
       "max": 85.0,
       "min": 29.0,
-      "current_gw_points": 79.0,
-      "half1": 937.0,
+      "current_gw_points": 81.0,
+      "half1": 939.0,
       "half2": 0,
       "gws": [
         76.0,
@@ -481,7 +481,7 @@
         48.0,
         29.0,
         64.0,
-        79.0,
+        81.0,
         null,
         null,
         null,
@@ -515,16 +515,16 @@
     },
     {
       "name": "Milan Procházka",
-      "total": 914.0,
+      "total": 918.0,
       "transfer_cost": 0,
       "avg": 56,
-      "form5": 275.0,
-      "sd": 12.1,
+      "form5": 279.0,
+      "sd": 12.4,
       "consistency": 78.3,
       "max": 81.0,
       "min": 37.0,
-      "current_gw_points": 67.0,
-      "half1": 914.0,
+      "current_gw_points": 71.0,
+      "half1": 918.0,
       "half2": 0,
       "gws": [
         43.0,
@@ -542,7 +542,7 @@
         37.0,
         53.0,
         81.0,
-        67.0,
+        71.0,
         null,
         null,
         null,
@@ -576,16 +576,16 @@
     },
     {
       "name": "Tomáš Čedík",
-      "total": 837.0,
+      "total": 838.0,
       "transfer_cost": 0,
       "avg": 52,
-      "form5": 268.0,
+      "form5": 269.0,
       "sd": 13.8,
       "consistency": 73.0,
       "max": 81.0,
       "min": 31.0,
-      "current_gw_points": 62.0,
-      "half1": 837.0,
+      "current_gw_points": 63.0,
+      "half1": 838.0,
       "half2": 0,
       "gws": [
         53.0,
@@ -603,7 +603,7 @@
         38.0,
         44.0,
         75.0,
-        62.0,
+        63.0,
         null,
         null,
         null,
@@ -637,16 +637,16 @@
     },
     {
       "name": "Lukas Čedík",
-      "total": 829.0,
+      "total": 831.0,
       "transfer_cost": 0,
       "avg": 49,
-      "form5": 275.0,
-      "sd": 17.2,
+      "form5": 277.0,
+      "sd": 17.5,
       "consistency": 71.2,
-      "max": 92.0,
+      "max": 94.0,
       "min": 36.0,
-      "current_gw_points": 92.0,
-      "half1": 829.0,
+      "current_gw_points": 94.0,
+      "half1": 831.0,
       "half2": 0,
       "gws": [
         36.0,
@@ -664,7 +664,7 @@
         40.0,
         39.0,
         44.0,
-        92.0,
+        94.0,
         null,
         null,
         null,
@@ -848,20 +848,20 @@
       "rank": 11
     },
     {
+      "points": 94.0,
+      "name": "Lukas Čedík",
+      "gw": "GW 16",
+      "transfers": 3,
+      "closed": false,
+      "rank": 11
+    },
+    {
       "points": 92.0,
       "name": "Josef Mokráň",
       "gw": "GW 06",
       "transfers": 0,
       "closed": true,
-      "rank": 12
-    },
-    {
-      "points": 92.0,
-      "name": "Lukas Čedík",
-      "gw": "GW 16",
-      "transfers": 3,
-      "closed": false,
-      "rank": 12
+      "rank": 13
     },
     {
       "points": 92.0,
@@ -869,7 +869,7 @@
       "gw": "GW 02",
       "transfers": 0,
       "closed": true,
-      "rank": 12
+      "rank": 13
     },
     {
       "points": 90.0,
@@ -888,12 +888,20 @@
       "rank": 16
     },
     {
+      "points": 87.0,
+      "name": "Josef Mokráň",
+      "gw": "GW 16",
+      "transfers": 2,
+      "closed": false,
+      "rank": 17
+    },
+    {
       "points": 86.0,
       "name": "Martin Šípek",
       "gw": "GW 02",
       "transfers": 1,
       "closed": true,
-      "rank": 17
+      "rank": 18
     },
     {
       "points": 86.0,
@@ -901,15 +909,7 @@
       "gw": "GW 15",
       "transfers": 1,
       "closed": true,
-      "rank": 17
-    },
-    {
-      "points": 85.0,
-      "name": "Josef Mokráň",
-      "gw": "GW 16",
-      "transfers": 2,
-      "closed": false,
-      "rank": 19
+      "rank": 18
     },
     {
       "points": 85.0,
@@ -917,7 +917,7 @@
       "gw": "GW 06",
       "transfers": 0,
       "closed": true,
-      "rank": 19
+      "rank": 20
     },
     {
       "points": 85.0,
@@ -925,7 +925,7 @@
       "gw": "GW 10",
       "transfers": 1,
       "closed": true,
-      "rank": 19
+      "rank": 20
     },
     {
       "points": 84.0,
@@ -953,6 +953,22 @@
     },
     {
       "points": 81.0,
+      "name": "Tomáš Kreps",
+      "gw": "GW 16",
+      "transfers": 2,
+      "closed": false,
+      "rank": 25
+    },
+    {
+      "points": 81.0,
+      "name": "Denis Dvořák",
+      "gw": "GW 16",
+      "transfers": 1,
+      "closed": false,
+      "rank": 25
+    },
+    {
+      "points": 81.0,
       "name": "Milan Procházka",
       "gw": "GW 15",
       "transfers": 0,
@@ -969,11 +985,11 @@
     },
     {
       "points": 79.0,
-      "name": "Tomáš Kreps",
+      "name": "Martin Vácha",
       "gw": "GW 16",
-      "transfers": 2,
+      "transfers": 0,
       "closed": false,
-      "rank": 27
+      "rank": 29
     },
     {
       "points": 79.0,
@@ -981,15 +997,7 @@
       "gw": "GW 06",
       "transfers": 2,
       "closed": true,
-      "rank": 27
-    },
-    {
-      "points": 79.0,
-      "name": "Denis Dvořák",
-      "gw": "GW 16",
-      "transfers": 1,
-      "closed": false,
-      "rank": 27
+      "rank": 29
     },
     {
       "points": 77.0,
@@ -997,7 +1005,7 @@
       "gw": "GW 07",
       "transfers": 0,
       "closed": true,
-      "rank": 30
+      "rank": 31
     },
     {
       "points": 77.0,
@@ -1005,7 +1013,7 @@
       "gw": "GW 02",
       "transfers": 1,
       "closed": true,
-      "rank": 30
+      "rank": 31
     },
     {
       "points": 76.0,
@@ -1013,7 +1021,7 @@
       "gw": "GW 15",
       "transfers": 2,
       "closed": true,
-      "rank": 32
+      "rank": 33
     },
     {
       "points": 76.0,
@@ -1021,7 +1029,7 @@
       "gw": "GW 06",
       "transfers": 0,
       "closed": true,
-      "rank": 32
+      "rank": 33
     },
     {
       "points": 76.0,
@@ -1029,7 +1037,7 @@
       "gw": "GW 01",
       "transfers": 0,
       "closed": true,
-      "rank": 32
+      "rank": 33
     },
     {
       "points": 75.0,
@@ -1037,15 +1045,7 @@
       "gw": "GW 15",
       "transfers": 2,
       "closed": true,
-      "rank": 35
-    },
-    {
-      "points": 75.0,
-      "name": "Martin Vácha",
-      "gw": "GW 16",
-      "transfers": 0,
-      "closed": false,
-      "rank": 35
+      "rank": 36
     },
     {
       "points": 75.0,
@@ -1053,7 +1053,7 @@
       "gw": "GW 15",
       "transfers": 0,
       "closed": true,
-      "rank": 35
+      "rank": 36
     },
     {
       "points": 74.0,
@@ -1113,6 +1113,14 @@
     },
     {
       "points": 71.0,
+      "name": "Milan Procházka",
+      "gw": "GW 16",
+      "transfers": 0,
+      "closed": false,
+      "rank": 40
+    },
+    {
+      "points": 71.0,
       "name": "Tomáš Čedík",
       "gw": "GW 07",
       "transfers": 0,
@@ -1125,7 +1133,7 @@
       "gw": "GW 01",
       "transfers": 0,
       "closed": true,
-      "rank": 46
+      "rank": 47
     },
     {
       "points": 70.0,
@@ -1133,7 +1141,7 @@
       "gw": "GW 10",
       "transfers": 1,
       "closed": true,
-      "rank": 46
+      "rank": 47
     },
     {
       "points": 70.0,
@@ -1141,7 +1149,7 @@
       "gw": "GW 09",
       "transfers": 0,
       "closed": true,
-      "rank": 46
+      "rank": 47
     },
     {
       "points": 69.0,
@@ -1149,7 +1157,7 @@
       "gw": "GW 09",
       "transfers": 0,
       "closed": true,
-      "rank": 49
+      "rank": 50
     },
     {
       "points": 69.0,
@@ -1157,7 +1165,7 @@
       "gw": "GW 10",
       "transfers": 0,
       "closed": true,
-      "rank": 49
+      "rank": 50
     }
   ],
   "worst": [
@@ -1632,7 +1640,7 @@
       "closed": false,
       "gold": {
         "name": "Josef Mokráň",
-        "points": 276.0
+        "points": 278.0
       },
       "silver": {
         "name": "Miroslav Paňák",
